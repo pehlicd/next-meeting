@@ -1,0 +1,26 @@
+{
+  "id": "next-meeting",
+  "name": "Next Meeting",
+  "version": "3.0.0",
+  "minNoctaliaVersion": "3.6.0",
+  "author": "furkanpehlivan",
+  "license": "MIT",
+  "description": "Shows your next Google Calendar meeting in the bar. No OAuth setup required.",
+  "tags": ["Bar", "Panel", "Productivity", "Calendar"],
+  "entryPoints": {
+    "main": "Main.qml",
+    "barWidget": "BarWidget.qml",
+    "panel": "Panel.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {
+      "icsUrl": "",
+      "refreshInterval": 300,
+      "maxTitleLength": 30,
+      "displayMode": "alwaysShow"
+    }
+  }
+}

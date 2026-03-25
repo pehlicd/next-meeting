@@ -1,0 +1,23 @@
+{
+  "bar_widget": {
+    "no_meetings": "No meetings",
+    "loading": "...",
+    "error": "Calendar error",
+    "settings": "Widget Settings",
+    "open_calendar": "Open Google Calendar",
+    "refresh": "Refresh"
+  },
+  "settings": {
+    "refreshInterval": "Refresh interval (seconds)",
+    "refreshInterval_description": "How often to check for new meetings.",
+    "calendarId": "Calendar ID",
+    "calendarId_description": "Google Calendar ID to use (default: primary).",
+    "maxTitleLength": "Max title length",
+    "maxTitleLength_description": "Truncate meeting titles longer than this.",
+    "displayMode": "Display mode",
+    "displayMode_description": "When to show the meeting text in the bar.",
+    "alwaysShow": "Always show",
+    "alwaysHide": "Icon only",
+    "onHover": "Show on hover"
+  }
+}
